@@ -1,0 +1,22 @@
+{
+  "name": "cypress-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Cypress tests that respect the command queue and retry-ability \u2014 no hard waits, no assigned command results, no removed cy.route.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cypress-consistency",
+      "description": "Write and review Cypress tests that respect the command queue and retry-ability \u2014 no hard waits, no assigned command results, no removed cy.route.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
